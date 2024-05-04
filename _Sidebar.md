@@ -9,9 +9,9 @@
 --------
 
 ### Análisis Kraken
-* [Análisis-Kraken](Análisis-Kraken)
+* [Análisis-Kraken](3.-Análisis-Kraken)
 --------
 
 ### Análisis Cypress
-* [Análisis-Cypress](Análisis-Cypress)
+* [Análisis-Cypress](4.-Análisis-Cypress)
 --------
