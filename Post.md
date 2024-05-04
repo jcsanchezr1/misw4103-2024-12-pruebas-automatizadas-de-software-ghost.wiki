@@ -1,4 +1,4 @@
-## Post
+## Escenarios Post
 
 ### Escenario 1:Creación y visualización de un tag de manera exitosa, visualización en un post creation:
 	GIVEN un usuario admin logueado en Ghost
