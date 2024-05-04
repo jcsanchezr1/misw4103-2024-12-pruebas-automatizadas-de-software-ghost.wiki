@@ -1,6 +1,7 @@
+# Proyecto Pruebas automatizadas Ghost
 
-##Grupo 19
-Integrantes:
+
+###Integrantes:
 | Nombre          | Correo |
 | --------------- |-------------|
 | Ian Beltran     | ip.beltran@uniandes.edu.co |
