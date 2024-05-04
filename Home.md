@@ -1,3 +1,8 @@
+
+# Proyecto Pruebas automatizadas
+## Pruebas extremo a extremo
+
+
 ##Grupo 19
 Integrantes:
 | Nombre          | Correo |
