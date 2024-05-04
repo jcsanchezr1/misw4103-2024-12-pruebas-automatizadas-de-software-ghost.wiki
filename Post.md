@@ -1,6 +1,6 @@
-### Post
+## Post
 
-# Escenario 1:Creación y visualización de un tag de manera exitosa, visualización en un post creation:
+### Escenario 1:Creación y visualización de un tag de manera exitosa, visualización en un post creation:
 	GIVEN un usuario admin logueado en Ghost
 	WHEN navega en la sección de tags
 	AND selecciona la opción de crear tag "new tag" 
