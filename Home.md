@@ -1,5 +1,4 @@
-## Funcionalidades Ghost
-
+##Grupo 19
 Integrantes:
 | Nombre          | Correo |
 | --------------- |-------------|
@@ -7,3 +6,6 @@ Integrantes:
 | Esteban Rico    | e.rico@uniandes.edu.co |
 | Laura Santana   | l.santanal@uniandes.edu.co |
 | Julio Sanchez   | jc.sanchezr1@uniandes.edu.co |
+
+
+## Funcionalidades Ghost
