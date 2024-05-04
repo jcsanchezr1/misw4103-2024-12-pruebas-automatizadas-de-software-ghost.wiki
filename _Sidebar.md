@@ -9,7 +9,7 @@
 --------
 
 ### Análisis Kraken
-* Análisis pros y contras
+* [Análisis-Kraken](Análisis-Kraken)
 --------
 
 ### Análisis Cypress
