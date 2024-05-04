@@ -5,7 +5,7 @@
 
 ### Escenarios E2E
 
-* [Escenarios E2E](2.-Escenarios-E2E)
+* [Post](2.1.-Post)
 --------
 
 ### Análisis Kraken
