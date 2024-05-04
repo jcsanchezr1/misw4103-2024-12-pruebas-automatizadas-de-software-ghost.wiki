@@ -10,4 +10,4 @@
 | Julio Sanchez   | jc.sanchezr1@uniandes.edu.co |
 
 
-## Funcionalidades Ghost
+
