@@ -5,7 +5,7 @@
 
 ### Escenarios E2E
 
-* Escenarios definidos para las pruebas automatizadas
+* [Escenarios E2E](Escenarios-E2E)
 --------
 
 ### Análisis Kraken
