@@ -1,6 +1,6 @@
 ### Funcionalidades Ghost
 
-* Descripción de funcionalidades utilizadas
+* [Funcionalidades Ghost](Funcionalidades-Ghost)
 --------
 
 ### Escenarios E2E
