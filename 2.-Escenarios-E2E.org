@@ -30,6 +30,7 @@
 *   And I click pages
 *   And I wait for 5 seconds
 *   And I validate the title of page "Page1"
+***
 
 
 
@@ -38,3 +39,6 @@
 
 
 
+
+
+***
