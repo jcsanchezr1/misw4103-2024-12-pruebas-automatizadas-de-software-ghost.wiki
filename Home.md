@@ -12,9 +12,11 @@
 
 ---------------------------------
 
-Note: To access to the wiki elements, check the Page elements located in the right of the screen.
+Nota: Para acceder a la información general, hacer click sobre la opción de "Pages" ubicada a la parte derecha de la pantalla,   
+  como se muestra a continuación.  
 
 
+![image](https://github.com/jcsanchezr1/misw4103-2024-12-pruebas-automatizadas-de-software-ghost/assets/166272729/631611d4-0120-418f-9832-4c5cd92f958b)
 
 
 
