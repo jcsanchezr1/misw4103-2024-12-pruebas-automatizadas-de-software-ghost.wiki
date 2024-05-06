@@ -10,4 +10,11 @@
 | Julio Sanchez   | jc.sanchezr1@uniandes.edu.co |
 
 
+---------------------------------
+
+Note: To access to the wiki elements, check the Page elements located in the right of the screen.
+
+
+
+
 
