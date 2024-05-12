@@ -21,3 +21,7 @@
 
 ## Análisis BackstopJS
 * [Análisis-BackstopJS](6.-Análisis-BackstopJS)
+
+
+## Video semana 6
+* [Video-semana-6](7.-Video-semana-6)
