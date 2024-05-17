@@ -22,6 +22,8 @@
 ## Análisis BackstopJS
 * [Análisis-BackstopJS](6.-Análisis-BackstopJS)
 
-
 ## Video semana 6
 * [Video-semana-6](7.-Video-semana-6)
+--------
+## Estrategias Generación de datos
+* [Estrategias-generacion-datos](8.-Estrategias-generacion-datos)
