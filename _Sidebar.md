@@ -23,8 +23,8 @@
 * [Análisis-BackstopJS](6.-Análisis-BackstopJS)
 
 ## Video semana 6
-* [Video-semana-6](7.-Video-Semana-6)
+* [Video-Semana-6](7.-Video-semana-6)
 --------
 ## Estrategias Generación de datos
-* [Estrategias-generacion-datos-cypress](8.-Estrategias-Generacion-Datos-Cypress)
-* [Estrategias-generacion-datos-kraken](9.-Estrategias-Generacion-Datos-Kraken)
+* [Estrategias-Generacion-Datos-Cypress](8.-Estrategias-generacion-datos-cypress)
+* [Estrategias-Generacion-Datos-Kraken](9.-Estrategias-generacion-datos-kraken)
