@@ -25,6 +25,7 @@
 ## Video semana 6
 * [Video-Semana-6](7.-Video-semana-6)
 --------
+
 ## Estrategias Generación de datos
 * [Estrategias-Generacion-Datos-Cypress](8.-Estrategias-generacion-datos-cypress)
 * [Estrategias-Generacion-Datos-Kraken](9.-Estrategias-generacion-datos-kraken)
