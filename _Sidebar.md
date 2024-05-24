@@ -29,3 +29,8 @@
 ## Estrategias Generación de datos
 * [Estrategias-Generacion-Datos-Cypress](8.-Estrategias-generacion-datos-cypress)
 * [Estrategias-Generacion-Datos-Kraken](9.-Estrategias-generacion-datos-kraken)
+
+--------
+
+## Análisis AXE DevTools - Pruebas de Accesibilidad Web
+* [Análisis-AXE-DevTools-Pruebas-De-Accesibilidad-Web]](10.-Analisis-AXE-DevTools-Pruebas-De-Accesibilidad-Web)
